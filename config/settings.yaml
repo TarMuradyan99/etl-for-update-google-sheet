@@ -1,0 +1,16 @@
+input_dir: data/raw
+processed_dir: data/processed
+output_dir: data/output
+log_file: logs/pipeline.log
+output_excel_name: report.xlsx
+
+sql_queries_file: config/sql_queries.yaml
+api_endpoints_file: config/api_endpoints.yaml
+output_google_sheets: true
+output_excel: false
+
+required_columns: []
+drop_columns: []
+rename_columns: {}
+fillna: {}
+calculated_fields: []

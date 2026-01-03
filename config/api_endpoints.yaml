@@ -1,0 +1,4 @@
+endpoints:
+  - name: sample_endpoint
+    url: https://api.example.com/data
+    params: {}

@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+pyyaml
+requests
+sqlalchemy
+python-dotenv
+gspread
+google-auth
